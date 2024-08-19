@@ -2,6 +2,7 @@
 
 ## Tutorials
 - [Getting started with KSP modding](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Getting-Started-with-KSP-Modding)
+- [Decompiling KSP](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Decompiling-KSP)
 
 ## Contributing to this wiki
 - [Template Page](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Template-Page)
