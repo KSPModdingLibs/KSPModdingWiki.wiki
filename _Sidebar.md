@@ -4,4 +4,4 @@
 - [Getting started with KSP modding](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Getting-Started-with-KSP-Modding)
 
 ## Contributing to this wiki
-- Template Page
+- [Template Page](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Template-Page)
