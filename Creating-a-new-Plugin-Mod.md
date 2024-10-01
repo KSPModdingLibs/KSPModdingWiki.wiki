@@ -148,25 +148,7 @@ Also note that we must state ``using UnityEngine`` for any of the following code
 
 ![image](https://github.com/user-attachments/assets/7640c9cd-d78c-475f-af69-7be2ee71f98a)
 
-
-
-# 7. Speeding up KSP launching for faster iteration.
-You can strip out a lot of unnecessary features to make KSP load faster for mod developement. Some folders you can usually delete (unless your mod will need them):
-* ``KSPedia``
-* ``Missions``
-* ``Spaces`` (IVAs)
-* ``Props`` (Objects used in IVAs)
-* ``zDeprecated`` (Old parts, some old vessels may not load without)
-* Some content of ``Parts``, whatever you don't need for testing
-* ``Agencies`` May cause minor issues
-* ``Flags``, ``FlagsAgency`` and ``FlagsOrganization`` May also cause minor issues
-
-You can also install the QuickStart mod to have the game automatically return to the scene you left it in: https://spacedock.info/mod/110/QuickStart
-
-Additionally, installing KSP Community fixes will speed up game loading through its caching functionality. Keep in mind though that it changes a few stock behaviors, I would recommend reading the list of features:
-https://forum.kerbalspaceprogram.com/topic/204002-18-112-kspcommunityfixes-bugfixes-and-qol-tweaks/
-
-# 8. Outlook
+# 7. Outlook
 This is as far as I've gotten at the time of writing. I'll likely update this (and post it in a more sensible space) as I learn more about modding and it's pitfalls. I hope this guide was helpful so far!
 
 I'll leave you with some links towards other resources you may find useful while creating mods:
