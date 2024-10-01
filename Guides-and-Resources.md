@@ -1,14 +1,26 @@
-[Creating a new plugin mod](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod)
-
-[Debugging KSP Plugins](https://gist.github.com/gotmachine/d973adcb9ae413386291170fa346d043)
+# General
 
 [Speeding up KSP loading](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Speeding-up-KSP-loading-for-faster-iteration)
 
 [Unity Explorer for KSP](https://github.com/KSPModdingLibs/UnityExplorerKSP?tab=readme-ov-file)
 
+# Plugins
+
+[Creating a new plugin mod](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod)
+
+[Debugging KSP Plugins](https://gist.github.com/gotmachine/d973adcb9ae413386291170fa346d043)
+
 [YT: Patched Conics Modding Journey](https://www.youtube.com/watch?v=maQjOMWcZho)
 
 [KSP Forum: Plugin Modding Guide (outdated)](https://forum.kerbalspaceprogram.com/topic/153765-getting-started-the-basics-of-writing-a-plug-in/)
+
+# ModuleManager
+
+[Field Guide](https://al2me6.notion.site/A-Field-Guide-To-ModuleManager-279b026272314cbfb24ea3a6cc406371) - unofficial, incomplete, but covers a lot of caveats that the official docs don't
+
+[Handbook](https://github.com/sarbian/ModuleManager/wiki/Module-Manager-Handbook) - official docs
+
+# Parts / Models
 
 KSP Forum: Part Modding Guides (possibly outdated, untested):
 - https://forum.kerbalspaceprogram.com/topic/160487-official-parttools/
