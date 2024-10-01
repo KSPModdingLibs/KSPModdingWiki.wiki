@@ -151,6 +151,8 @@ Also note that we must state ``using UnityEngine`` for any of the following code
 # 7. Outlook
 This is as far as I've gotten at the time of writing. I'll likely update this (and post it in a more sensible space) as I learn more about modding and it's pitfalls. I hope this guide was helpful so far!
 
+Please see [Guides and Resources](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Guides-and-Resources) for additional useful information, including how to attach the debugger to the game so you can step through your mod's code.
+
 ### Credits
 Screenshots taken from:
 * https://www.youtube.com/watch?v=Kfp-G4NWyJs
