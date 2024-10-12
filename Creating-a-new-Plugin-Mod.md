@@ -20,31 +20,13 @@ I am not a mod developer, I am just starting out. I got a lot of help, and I'm w
 
 
 ## 3. Set up KSP Build Tools
-### Add the KSP Build Tools Submodule
-#### Installing Git
-* Navigate to https://git-scm.com/downloads and download your appropriate version for your OS
-* Run the installer
-#### Set up Visual Studio to use Git
-* In Visual Studio (which may need to be restarted), navigate to Git Changes and choose ``Create Git Repository...``
-* You can log in with github here if you wish, or create a local only repository
-* You can also give your repository a description here
-* Select ``Create and Push``
+### Add the KSP Build Tools Package
 
-![image](https://github.com/user-attachments/assets/668dbfa3-ac05-45b8-a9b0-71f0686c6a10)
-
-
-#### Adding KSP Build Tools as a Git Submodule
-
-* Open the previously installed Git GUI and select ``Open existing Repository``
-* Browse to your project folder and copy its Path. You can find its path by clicking on the 3 dots next to the ``master`` branch name and selecting ``Open in File Explorer``
-* Insert the path into Git GUI and select ``Open``
-* Select in the top line ``Repository``, then ``Git Bash``
-* You can apparently also right click in windows explorer and select ``Git Bash`` to shortcut this process.
-* Navigate to https://github.com/KSPModdingLibs/KSPBuildTools and copy the git submodule command. This will most likely be ```git submodule add https://github.com/KSPModdingLibs/KSPBuildTools.git```
-* Paste this command into the Git Bash shell and execute it
-
-![image](https://github.com/user-attachments/assets/5a948d0f-8ecb-492f-83ac-14e878e37319)
-
+* Right-click on your project in the solution explorer and select "Manage Nuget Packages" 
+  ![image](https://github.com/user-attachments/assets/c0bf4d62-a91c-4fdd-aa0b-d8e823ca8fed)
+* Select "Browse" and search for KSPBuildTools.  Click "Install":
+  ![image](https://github.com/user-attachments/assets/6b9109d8-5696-4c53-b77e-39cb6537a7b9)
+  ![image](https://github.com/user-attachments/assets/d5b0fbae-4e26-46c4-a2d6-8203932f71a3)
 
 #### Configuring Visual Studio to use KSP Build Tools
 
@@ -55,12 +37,6 @@ I am not a mod developer, I am just starting out. I got a lot of help, and I'm w
 * Right-click your ModName folder again and select ``Edit Project File``
 
 ![image](https://github.com/user-attachments/assets/84ae939b-510a-4890-a72e-457a5c0fa747)
-
-* Navigate to https://github.com/KSPModdingLibs/KSPBuildTools?tab=readme-ov-file#kspcommonprops and copy the ``<Import ...`` line. This will most likely be: 
-```<Import Project="$(SolutionDir)KSPBuildTools\KSPCommon.targets" />```
-* Insert the copied line **after** ``  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />``
-
-![image](https://github.com/user-attachments/assets/c3835514-52f8-4569-9601-8b55390a1850)
 
 * Delete the entire ``<ItemGroup>...`` that includes ``Reference``s, as those are replaced by KSP Build Tools.
 
