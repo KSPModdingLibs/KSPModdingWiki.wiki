@@ -22,13 +22,13 @@ I am not a mod developer, I am just starting out. I got a lot of help, and I'm w
 ## 3. Set up KSP Build Tools
 ### Add the KSP Build Tools Package
 
-* Right-click on your project in the solution explorer and select "Manage Nuget Packages" 
+* Right-click on your project in the solution explorer and select "Manage Nuget Packages"
 
-  ![image](https://github.com/user-attachments/assets/c0bf4d62-a91c-4fdd-aa0b-d8e823ca8fed)
+![image](https://github.com/user-attachments/assets/f01546e5-a7f6-4c84-b3dd-23eecdd5e67a)
 
 * Select "Browse" and search for KSPBuildTools.  Click "Install":
-  ![image](https://github.com/user-attachments/assets/6b9109d8-5696-4c53-b77e-39cb6537a7b9)
-  ![image](https://github.com/user-attachments/assets/d5b0fbae-4e26-46c4-a2d6-8203932f71a3)
+
+![image](https://github.com/user-attachments/assets/cf28c894-9188-465b-a341-01c23341dc13)
 
 #### Configuring Visual Studio to use KSP Build Tools
 
