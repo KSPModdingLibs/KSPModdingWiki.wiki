@@ -44,6 +44,12 @@ I am not a mod developer, I am just starting out. I got a lot of help, and I'm w
 
 ![image](https://github.com/user-attachments/assets/bb8e12c2-1219-4e75-aa48-afc285886c83)
 
+* **If KSPBuildTools is on version stable-0.0.1**, it has a bug where it won't be able to use ReferencePath correctly.  To work around it, add the following line just before KSPBuildTools.props is imported:
+
+`<Import Project="$(MSBuildThisFile).user" Condition="Exists('$(MSBuildThisFile).user')"/>`
+
+![image](https://github.com/user-attachments/assets/8a0a1d03-66a8-43da-85f3-5b7abcbdb99b)
+
 * Right-click your ModName folder again and select ``Reload Project with Dependencies`` 
 
 ![image](https://github.com/user-attachments/assets/09088237-8bfa-45da-a621-559f80119b10)
@@ -51,7 +57,6 @@ I am not a mod developer, I am just starting out. I got a lot of help, and I'm w
 * **If your KSP Folder is not in the default Steam installation directory**: In the Solution Explorer double-click ``Properties`` and navigate to ``Reference Paths``
     * Select ``Browse`` and select your KSP installation folder
     * Select ``Add Folder``
-
 
 <details>
   
