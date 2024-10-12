@@ -10,7 +10,7 @@ I am not a mod developer, I am just starting out. I got a lot of help, and I'm w
 ![image](https://github.com/user-attachments/assets/30e2e2a5-3d2b-466b-8578-881f4fc88dd4)
 
 ## 2. Creating the Project
-* Create a new Project with the preset ``Class Library (.Net Framework)``. Make sure it is that exact name. It must be the exact one shown in the image, meant for dll creation with C#.
+* Create a new Project with the preset ``Class Library (.Net Framework)``. Make sure it says ".NET Framework" and NOT just "Class Library". It must be the exact one shown in the image.
 
 ![image](https://github.com/user-attachments/assets/c3bc7c16-c4e7-415c-b093-e6f2cf629287)
 * Click Next and Name your Project
