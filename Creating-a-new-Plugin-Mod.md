@@ -23,7 +23,9 @@ I am not a mod developer, I am just starting out. I got a lot of help, and I'm w
 ### Add the KSP Build Tools Package
 
 * Right-click on your project in the solution explorer and select "Manage Nuget Packages" 
+
   ![image](https://github.com/user-attachments/assets/c0bf4d62-a91c-4fdd-aa0b-d8e823ca8fed)
+
 * Select "Browse" and search for KSPBuildTools.  Click "Install":
   ![image](https://github.com/user-attachments/assets/6b9109d8-5696-4c53-b77e-39cb6537a7b9)
   ![image](https://github.com/user-attachments/assets/d5b0fbae-4e26-46c4-a2d6-8203932f71a3)
