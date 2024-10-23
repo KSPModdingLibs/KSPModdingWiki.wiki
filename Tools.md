@@ -5,4 +5,4 @@
 * [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/)  
   A popular IDE for compiling C#.  Can be used with [KSPBuildTools](https://github.com/KSPModdingLibs/KSPBuildTools) to [build plugin mods for KSP](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod).
 * [io_object_mu](https://github.com/taniwha/io_object_mu)  
-  A plugin for Blender that allows for importing and exporting .mu files.
+  A plugin for Blender that allows for importing and exporting .mu files.  Versions 3.x are recommended.
