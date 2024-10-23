@@ -42,9 +42,23 @@ Classes that inherit from `VesselModule` will be added to every `Vessel` in the 
 
 # InternalModel
 
+In the IVA world, this is an analog to a Part.  Each part may specify one InternalModel by name, which will be instantiated when a Kerbal is in the part.  The InternalModel contains InternalSeats and InternalProps.
+
+An InternalModel is created from a top-level `INTERNAL` node in a .cfg file.  It may have one or more `MODEL` nodes that specify the .mu files to instantiate for that internal space.  If there isn't one, then a .mu file in the same folder as the .cfg will be used.  The collection of InternalModel prefabs is stored in the GameDatabase.
+
+The `INTERNAL` node may contain `PROP` nodes which are references to props to place, including their position, scale, and rotation.  Typically these are not edited by hand, but created by exporting the internal cfg from PartTools.  These `PROP` nodes may also have `MODULE` nodes that will be added to that prop's list of modules on load.
+
+The `INTERNAL` node may also contain `MODULE` nodes directly.  These nodes will create an empty prop in the internal space and add the module to it.  This is how InternalSeat and InternalCameraSwitch modules are typically added in the stock internal spaces.
+
 # InternalProp
 
+Props are decorations that can be placed in InternalModels.  Some of them are actually interactive, like the stock throttle lever prop.  And some can show information like the stock altimeter.  RasterPropMonitor and MOARdV's Avionics Systems are two mods that expand the functionality of props so that it can be possible to fly entire missions from IVA.
+
+A Prop is created from a top-level `PROP` node in a .cfg file.  It may have one or more `MODEL` nodes, as well `MODULE` nodes that give it behaviors.  The collection of Prop prefabs is stored in the GameDatabase.  These prefabs are cloned when loading the InternalModels into the GameDatabase.
+
 # InternalModule
+
+Similar to how PartModules add behaviors to Parts, InternalModules add behaviors to Props.  There are 3 ways that InternalModules can be set up in a .cfg file: Inside a top-level PROP node (in which case the MODULE is added to every placement of that prop), inside a top-level INTERNAL node (in which case the module belongs to the internal space itself), or inside a PROP node inside an INTERNAL node (which adds the module to that singular placement of the prop).
 
 # CelestialBody
 
