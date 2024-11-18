@@ -6,9 +6,9 @@ This is an attribute that you can place on a class that inherits from `MonoBehav
 
 `ConfigNode`s are created from .cfg text files in GameData, and are the core way that objects are configured for the game.  A ConfigNode has a name, a list of child nodes, and a list of key/value field pairs.  The name of the ConfigNode is the keyword used before the curly braces.  It usually indicates the *type* of the node rather than its name, although there are exceptions like fx blocks in parts.  Many ConfigNodes also have a `name` field which uniquely identifies it among all the possible nodes of the same type (i.e. ConfigNode.name).
 
-The GameDatabase holds all loaded .cfg files and nodes.
+The [GameDatabase](#gamedatabase) holds all loaded .cfg files and nodes.
 
-ModuleManager is a tool for using .cfg files to modify other .cfg files, and is invaluable in the modding ecosystem so that different mods can alter the same parts without needing to actually overwrite each other's files.
+[ModuleManager](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Guides-and-Resources#modulemanager) is a tool for using .cfg files to modify other .cfg files, and is invaluable in the modding ecosystem so that different mods can alter the same parts without needing to actually overwrite each other's files.
 
 # GameEvents
 
@@ -32,6 +32,8 @@ Parts are created by cloning a prefab from the `GameDatabase`.  The prefab is ac
 
 Most of the behavior of Parts is provided by PartModules.  These are instantiated as components on the Part gameobject.  The `PART` node in the cfg file specifies which modules are in the part.
 
+Most of the player-facing functionality in a PartModule is usually handled by `[KSPField]`s and `[KSPEvent]`s.  Any property with `[KSPField(isPersistant=true)]` will be automatically saved in craft files and vessels in flight.
+
 # VesselModule
 
 Classes that inherit from `VesselModule` will be added to every `Vessel` in the world.  This is a good place to store information per-vessel and especially for unloaded vessels, as well as persisting per-vessel data to the save file.  Please pay careful attention to the `Activation` and `ShouldBeActive` methods so that you do not spend time updating unloaded vessels, flags, debris, etc. if you don't need to.
@@ -39,6 +41,8 @@ Classes that inherit from `VesselModule` will be added to every `Vessel` in the 
 # ScenarioModule
 
 # Scene
+
+The current scene can be accessed via `HighLogic.LoadedScene`.
 
 # InternalModel
 
@@ -62,7 +66,11 @@ Similar to how PartModules add behaviors to Parts, InternalModules add behaviors
 
 # CelestialBody
 
+This is a star, planet, or moon in the solar system.
+
 # GameDatabase
+
+The GameDatabase contains all of the loaded content (audio, textures, models, parts, props, and more!) and ConfigNodes.
 
 # KSPField
 
