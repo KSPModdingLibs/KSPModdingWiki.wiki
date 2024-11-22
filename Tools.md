@@ -6,3 +6,5 @@
   A popular IDE for compiling C#.  Can be used with [KSPBuildTools](https://github.com/KSPModdingLibs/KSPBuildTools) to [build plugin mods for KSP](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod).
 * [io_object_mu](https://github.com/taniwha/io_object_mu)  
   A plugin for Blender that allows for importing and exporting .mu files.  Blender versions 3.x are recommended.
+* [TextAnalysisTool.NET](https://textanalysistool.github.io/)  
+  An excellent tool for reading, searching, and filtering large log files
