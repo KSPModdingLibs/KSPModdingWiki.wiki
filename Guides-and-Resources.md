@@ -25,6 +25,7 @@
 # Parts / Models
 
 KSP Forum: Part Modding Guides (possibly outdated, untested):
+- https://forum.kerbalspaceprogram.com/topic/226382-unity-setup-guide-for-iva-editing-2024/
 - https://forum.kerbalspaceprogram.com/topic/160487-official-parttools/
 - https://forum.kerbalspaceprogram.com/topic/169578-parts-demo-–-blender-gimp-and-unity-files-dec-7-2019/
 - https://wiki.kerbalspaceprogram.com/wiki/Category:Modding_Tutorials
