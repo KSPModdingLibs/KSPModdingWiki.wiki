@@ -1,3 +1,5 @@
+Since most changes to code or content requires restarting the game, it helps a lot to make loading times as fast as possible.
+
 You can strip out a lot of unnecessary features to make KSP load faster for mod development. Some folders you can usually delete (unless your mod will need them):
 * ``KSPedia``
 * ``Missions``
