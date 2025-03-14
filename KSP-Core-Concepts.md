@@ -8,7 +8,7 @@ This is an attribute that you can place on a class that inherits from `MonoBehav
 
 The [GameDatabase](#gamedatabase) holds all loaded .cfg files and nodes.
 
-[ModuleManager](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Guides-and-Resources#modulemanager) is a tool for using .cfg files to modify other .cfg files, and is invaluable in the modding ecosystem so that different mods can alter the same parts without needing to actually overwrite each other's files.
+[ModuleManager](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Guides-and-Resources#modulemanager) is a tool for using .cfg files to modify other .cfg files, and is invaluable in the modding ecosystem so that different mods can alter the same configs without needing to actually overwrite each other's files.
 
 # GameEvents
 
