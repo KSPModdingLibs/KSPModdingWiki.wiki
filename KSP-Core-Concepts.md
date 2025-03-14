@@ -46,7 +46,7 @@ The current scene can be accessed via `HighLogic.LoadedScene`.
 
 # InternalModel
 
-In the IVA world, this is an analog to a Part.  Each part may specify one InternalModel by name, which will be instantiated when a Kerbal is in the part.  The InternalModel contains InternalSeats and InternalProps.
+In the IVA world, this is an analog to a Part.  Each part may specify one InternalModel by name, which will be instantiated when a Kerbal is in the part.  Note that some mods change this: FreeIva can create two internal models per part for centrifuges and will also create them even when Kerbals are not in the part.  ProbeControlRoom can create internal models for probes as well.
 
 An InternalModel is created from a top-level `INTERNAL` node in a .cfg file.  It may have one or more `MODEL` nodes that specify the .mu files to instantiate for that internal space.  If there isn't one, then a .mu file in the same folder as the .cfg will be used.  The collection of InternalModel prefabs is stored in the GameDatabase.
 
