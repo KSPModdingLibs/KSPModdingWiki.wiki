@@ -1,5 +1,7 @@
 * [PartTools](https://web.archive.org/web/20240927111307/https://forum.kerbalspaceprogram.com/applications/core/interface/file/attachment.php?id=372)  
   A package for [Unity 2019.4.18f](https://unity.com/releases/editor/whats-new/2019.4.18) that assists in creating .mu files and IVA layouts.  The TextMeshPro package can be found [here](https://github.com/user-attachments/files/17904180/TextMesh.Pro.-.Release.1.0.56.2017.3.0b2.dll.only.zip).
+* [Starilex NightStar](https://forum.kerbalspaceprogram.com/topic/208525-starilex-nightstar-better-ksparttools-for-ivas/)  
+  A better version of PartTools for IVA development.  The official PartTools has a bug in locales where comma is used as a decimal separator; this fixes that and adds several more tools that are useful for placing props.
 * [VSCode](https://code.visualstudio.com/)  
   Mostly a text editor, but can also be configured to compile C#.  Works great for editing .cfg files with [this extension](https://marketplace.visualstudio.com/items?itemName=al2me6.ksp-cfg-support)
 * [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/)  
