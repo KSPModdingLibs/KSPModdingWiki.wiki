@@ -1,6 +1,6 @@
 # KSPAddon
 
-This is an attribute that you can place on a class that inherits from `MonoBehaviour`, which will mark that class as an addon.  KSP will instantiate an object with this component on certain scene transitions according to the parameters you use for the `Startup` and `once` values.
+This is an attribute that you can place on a class that inherits from `MonoBehaviour`, which will mark that class as an addon.  KSP will instantiate an object with this component on certain scene transitions according to the parameters you use for the `Startup` and `once` values.  Note that setting `once` to true does not automatically prevent the addon from being destroyed on scene switches; you must use `DontDestroyOnLoad` if you want that behavior.
 
 # ConfigNode
 
