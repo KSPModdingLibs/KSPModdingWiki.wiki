@@ -6,6 +6,8 @@
 
 [KSP Core Concepts](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/KSP-Core-Concepts)
 
+[Modding Tools](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Tools)
+
 # Plugins
 
 [Creating a new plugin mod](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod)
