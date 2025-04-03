@@ -40,6 +40,12 @@ Classes that inherit from `VesselModule` will be added to every `Vessel` in the 
 
 # ScenarioModule
 
+The base class for behaviors that represent a specific aspect of gameplay that operates per save file.  Some `ScenarioModule`s may only exist for certain game modes - for example the `Funding` `ScenarioModule` only exists in career games.  Fields marked with the `[KSPField]` attribute will automatically be saved and loaded in the user's saved game.
+
+## KSPScenario Attribute
+
+This is an attribute that should be placed on a class inheriting from `ScenarioModule` and determines some settings about which game modes and scenes the module should be created in.
+
 # Scene
 
 The current scene can be accessed via `HighLogic.LoadedScene`.
