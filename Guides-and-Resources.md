@@ -4,8 +4,6 @@
 
 [Unity Explorer for KSP](https://github.com/KSPModdingLibs/UnityExplorerKSP?tab=readme-ov-file)
 
-[KSP Core Concepts](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/KSP-Core-Concepts)
-
 [Modding Tools](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Tools)
 
 # Plugins
@@ -15,6 +13,8 @@
 [Debugging KSP Plugins](https://gist.github.com/gotmachine/d973adcb9ae413386291170fa346d043)
 
 [KSP API Reference](https://programmerfailure.github.io/KSPDocsSite/) - built from [XML-Documentation-for-the-KSP-API](https://github.com/ProgrammerFailure/XML-Documentation-for-the-KSP-API/)
+
+[KSP API Core Concepts](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/KSP-Core-Concepts)
 
 [YT: Patched Conics Modding Journey](https://www.youtube.com/watch?v=maQjOMWcZho)
 
