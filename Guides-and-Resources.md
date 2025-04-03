@@ -14,6 +14,8 @@
 
 [Debugging KSP Plugins](https://gist.github.com/gotmachine/d973adcb9ae413386291170fa346d043)
 
+[KSP API Reference](https://programmerfailure.github.io/KSPDocsSite/) - built from [XML-Documentation-for-the-KSP-API](https://github.com/ProgrammerFailure/XML-Documentation-for-the-KSP-API/)
+
 [YT: Patched Conics Modding Journey](https://www.youtube.com/watch?v=maQjOMWcZho)
 
 [KSP Forum: Plugin Modding Guide (outdated)](https://forum.kerbalspaceprogram.com/topic/153765-getting-started-the-basics-of-writing-a-plug-in/)
