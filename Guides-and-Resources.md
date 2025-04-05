@@ -20,6 +20,12 @@ Creating a new plugin mod: [Windows](https://github.com/KSPModdingLibs/KSPModdin
 
 [KSP Forum: Plugin Modding Guide (outdated)](https://forum.kerbalspaceprogram.com/topic/153765-getting-started-the-basics-of-writing-a-plug-in/)
 
+Microsoft docs:
+* [MSBuild/.csproj reference](https://learn.microsoft.com/en-us/visualstudio/msbuild/msbuild?view=vs-2022)
+* [.NET 4.8 API reference](https://learn.microsoft.com/en-us/dotnet/api/?view=netframework-4.8.1)
+
+[Unity 2019.4 Scripting Reference](https://docs.unity3d.com/2019.4/Documentation/ScriptReference/index.html)
+
 # ModuleManager
 
 [Field Guide](https://al2me6.notion.site/A-Field-Guide-To-ModuleManager-279b026272314cbfb24ea3a6cc406371) - unofficial, incomplete, but covers a lot of caveats that the official docs don't
