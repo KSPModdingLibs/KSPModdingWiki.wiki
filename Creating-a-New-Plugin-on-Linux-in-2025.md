@@ -94,7 +94,7 @@ to set a few parameters (this may change in the near future, see [#50 at KSPBuil
         <BinariesOutputRelativePath>GameData/$(ModName)/</BinariesOutputRelativePath>
     </PropertyGroup>
 ```
-KSPBuildTools uses RepoRootPath and BinariesOutputRelativePath to know where to put your compiled files (this may change in the near future, see [#50 at KSPBuildTools](https://github.com/KSPModdingLibs/KSPBuildTools/issues/50)).
+KSPBuildTools uses these to know where to put your compiled files.
 
 Your .csproj file now should have everything you need to build your project. Except that we have to tell KSPBuildTools 
 where your KSP install is, so that it can use the assemblies from it. However, the location of KSP may vary on different 
