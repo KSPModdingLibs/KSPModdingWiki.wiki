@@ -6,3 +6,4 @@ Primary pages:
 
 * [Guides and Resources](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Guides-and-Resources)
 * [Tools](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Tools)
+* [Communities](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Communities)
