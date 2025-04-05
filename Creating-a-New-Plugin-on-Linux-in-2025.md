@@ -1,7 +1,8 @@
 # Howto: develop KSP plugins on linux
 
-Please note this is not at all comprehensive and that I'm still new to KSP modding. Also, I'm running Ubuntu 24.04, which has
-at least one ideosyncracy (involving nuget).
+>[!NOTE]
+>This is not at all comprehensive and that I'm still new to KSP modding. Also, I'm running Ubuntu 24.04, which has
+>at least one ideosyncracy (involving nuget).
 
 Despite the facts that:
 * Visual Studio (at least to my knowledge) is uninstallable on linux (even thru wine)
@@ -18,8 +19,6 @@ You can still develop KSP plugins on linux! Here's how:
   * KSP CFG Language Server
   * Unity Code Snippets
   * and XML \(for editing .csproj files\)
-
-I do not use the C# Dev Kit extension bc it depends on actually having .NET installed (which I don't of any version).
 * Git/Hub
 * The latest version of [Mono](https://www.mono-project.com/). At the time of writing this is 6.12; run `mono --version`
   to see your Mono version.
@@ -64,8 +63,9 @@ a wonderful resource.)
   
 ## 3: Create your .csproj file
 
-I'm going to explain this in detail, as a note to myself and because there's quite a bit of VS IDE generation that (can)
-go into this file that, without VS, has to be done manually. Feel free to skip around if you know what you're doing.
+>[!NOTE]
+>I'm going to explain this in detail, as a note to myself and because there's quite a bit of VS IDE generation that (can)
+>go into this file that, without VS, has to be done manually. Feel free to skip around if you know what you're doing.
 
 So the csproj file's job is to tell msbuild (more on it later) how to build your project. This involves referencing all the
 source files, all the KSP assemblies, etc, etc. Fortunately, most of this can be automated. So, go ahead and open
@@ -86,7 +86,7 @@ up that file and add this:
 ```
 [KSPBuildTools](https://github.com/KSPModdingLibs/KSPBuildTools) will handle referencing the KSP assemblies and a lot of
 other things for you, which is nice. However, it expects to be in a solution, which, without VS, we do not have, in order
-to set a few parameters. So then, underneath the `</PropertyGroup>` tag, add:
+to set a few parameters (this may change in the near future, see [#50 at KSPBuildTools](https://github.com/KSPModdingLibs/KSPBuildTools/issues/50)). So then, underneath the `</PropertyGroup>` tag, add:
 ```xml
     <PropertyGroup>
         <ModName>YourModNameHere</ModName>
@@ -94,11 +94,11 @@ to set a few parameters. So then, underneath the `</PropertyGroup>` tag, add:
         <BinariesOutputRelativePath>GameData/$(ModName)/</BinariesOutputRelativePath>
     </PropertyGroup>
 ```
-KSPBuildTools uses RepoRootPath and BinariesOutputRelativePath to know where to put your compiled files. Your .csproj file
-now should have everything you need to build your project. Except that we have to tell KSPBuildTools where your KSP install
-is, so that it can use the assemblies from it. However, the location of KSP may vary on different devs' machines, and so
-it is a good idea to create a .csproj.user file in the same place and with the same name as your csproj file. This should
-NOT be checked into git: I recommend adding a line with `*.user` to the end of your .gitignore. So now, in
+KSPBuildTools uses RepoRootPath and BinariesOutputRelativePath to know where to put your compiled files (this may change in the near future, see [#50 at KSPBuildTools](https://github.com/KSPModdingLibs/KSPBuildTools/issues/50)).
+
+Your .csproj file now should have everything you need to build your project. Except that we have to tell KSPBuildTools 
+where your KSP install is, so that it can use the assemblies from it. However, the location of KSP may vary on different 
+devs' machines, and so it is a good idea to create a .csproj.user file in the same place and with the same name as your csproj file. This should NOT be checked into git: I recommend adding a line with `*.user` to the end of your .gitignore. So now, in
 `src/YourModName.csproj.user` write:
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -110,7 +110,11 @@ NOT be checked into git: I recommend adding a line with `*.user` to the end of y
     </PropertyGroup>
 </Project>
 ```
-NB this path may be in the hidden folder `~/.steam`.
+
+>[!TIP]
+>If you have installed KSP via steam this path may be in the hidden folder `~/.steam`. KSPBuildTools can detect KSP from steam
+>on other platforms, but not on Linux. If you're reading this and you have installed KSP via steam, please consider opening a PR
+>oon KSPBuildTools to get this added.
 
 Now, it is finally time to...
 
@@ -120,15 +124,14 @@ But first we have to actually install KSPBuildTools (and any other nuget package
 open a terminal in your repo root and run `msbuild src/YourModName.csproj -t:restore`. If you should ever wish to add
 other packages or update your KSPBuildTools version, update your csproj file and rerun this command.
 
-If you get any errors about msbuild not being found, make sure mono is properly installed and on your PATH.
+If you get any errors about msbuild not being found, make sure the latest mono is properly installed and on your PATH.
 
 Ok, now, you can finally build your project! Run `msbuild src/YourModName.csproj`. That's it! you did it!
 
-NB while doing this you may get a warning like this:
-```
-/usr/lib/mono/msbuild/Current/bin/Microsoft.Common.CurrentVersion.targets(31,3): warning MSB4011: "/home/you/path/to/repo/src/YourModName.csproj.user" cannot be imported again. It was already imported at "/home/you/.nuget/packages/kspbuildtools/0.0.3/build/KSPBuildTools.props (49,3)". This is most likely a build authoring error. This subsequent import will be ignored. [/home/you/your/repo/src/YourModName.csproj]
-```
-This is harmless and can be ignored.
+>[!NOTE]
+>While doing this you may get a warning like this:
+>`/usr/lib/mono/msbuild/Current/bin/Microsoft.Common.CurrentVersion.targets(31,3): warning MSB4011: "/home/you/path/to/repo/src/YourModName.csproj.user" cannot be imported again. It was already imported at "/home/you/.nuget/packages/kspbuildtools/0.0.3/build/KSPBuildTools.props (49,3)". This is most likely a build authoring error. This subsequent import will be ignored. [/home/you/your/repo/src/YourModName.csproj]`
+>This is harmless and can be ignored.
 
 ## 5: Not quite: testing out your plugin
 
