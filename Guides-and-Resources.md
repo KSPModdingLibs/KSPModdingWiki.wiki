@@ -2,8 +2,6 @@
 
 [Speeding up KSP loading](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Speeding-up-KSP-loading-for-faster-iteration)
 
-[Unity Explorer for KSP](https://github.com/KSPModdingLibs/UnityExplorerKSP?tab=readme-ov-file)
-
 [Modding Tools](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Tools)
 
 # Plugins
