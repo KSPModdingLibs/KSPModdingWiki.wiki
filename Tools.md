@@ -10,3 +10,5 @@
   A plugin for Blender that allows for importing and exporting .mu files.  Blender versions 3.x are recommended.
 * [TextAnalysisTool.NET](https://textanalysistool.github.io/)  
   An excellent tool for reading, searching, and filtering large log files
+* [UnityExplorerKSP](https://github.com/KSPModdingLibs/UnityExplorerKSP?tab=readme-ov-file)  
+  A KSP-specific version of UnityExplorer, which runs in-game and lets you inspect and edit nearly anything within the unity engine.
