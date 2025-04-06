@@ -34,6 +34,8 @@ Microsoft docs:
 
 # Parts / Models
 
+[KSP1 Modding Bible](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki)
+
 KSP Forum: Part Modding Guides (possibly outdated, untested):
 - https://forum.kerbalspaceprogram.com/topic/226382-unity-setup-guide-for-iva-editing-2024/
 - https://forum.kerbalspaceprogram.com/topic/160487-official-parttools/
