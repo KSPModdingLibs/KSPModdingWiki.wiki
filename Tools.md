@@ -5,7 +5,7 @@
 * [VSCode](https://code.visualstudio.com/)  
   Mostly a text editor, but can also be configured to compile C#.  Works great for editing .cfg files with [this extension](https://marketplace.visualstudio.com/items?itemName=al2me6.ksp-cfg-support)
 * [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/)  
-  A popular IDE for compiling C#.  Can be used with [KSPBuildTools](https://github.com/KSPModdingLibs/KSPBuildTools) to [build plugin mods for KSP](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod).
+  A popular IDE for compiling C#.  Can be used with [KSPBuildTools](https://github.com/KSPModdingLibs/KSPBuildTools) to [build plugin mods for KSP](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod-on-Windows).
 * [io_object_mu](https://github.com/taniwha/io_object_mu)  
   A plugin for Blender that allows for importing and exporting .mu files.  Blender versions 3.x are recommended.
 * [TextAnalysisTool.NET](https://textanalysistool.github.io/)  
