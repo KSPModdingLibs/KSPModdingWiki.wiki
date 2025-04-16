@@ -14,6 +14,8 @@ Creating a new plugin mod: [Windows](https://github.com/KSPModdingLibs/KSPModdin
 
 [KSP API Core Concepts](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/KSP-Core-Concepts)
 
+[Decompiling KSP](https://gist.github.com/HB-Stratos/af9250029a93eec67b37ec9bd8a1009d)
+
 [YT: Patched Conics Modding Journey](https://www.youtube.com/watch?v=maQjOMWcZho)
 
 [KSP Forum: Plugin Modding Guide (outdated)](https://forum.kerbalspaceprogram.com/topic/153765-getting-started-the-basics-of-writing-a-plug-in/)
