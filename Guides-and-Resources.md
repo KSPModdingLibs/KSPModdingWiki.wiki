@@ -32,7 +32,7 @@ Microsoft docs:
 
 # Parts / Models
 
-[KSP1 Modding Bible](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki)
+[KSP1 Modding Bible](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki) - an extensive wiki (but not editable) largely focused on part modding, but covers some other topics as well.
 
 KSP Forum: Part Modding Guides (possibly outdated, untested):
 - https://forum.kerbalspaceprogram.com/topic/226382-unity-setup-guide-for-iva-editing-2024/
