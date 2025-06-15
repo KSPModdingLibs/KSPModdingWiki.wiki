@@ -2,7 +2,7 @@ Execution order of the `Monobehaviour` [message methods](https://docs.unity3d.co
 
 Note that while execution order of same `ExecutionOrder` `Monobehaviour` objects is documented as non-deterministic, in practice the messages are usually called by a pre-order depth-first traversal of the scene hierarchy, but this isn't true for all messages and in all situations.
 
-Setting a non-default `ExecutionOrder` can be done with an attribute, for example : 
+Setting a non-default `ExecutionOrder` can be done with the `DefaultExecutionOrder` attribute, for example : 
 ```cs
 [DefaultExecutionOrder(50)]
 public class MyKSPMonobehaviour : Monobehaviour
