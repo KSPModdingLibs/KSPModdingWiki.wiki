@@ -8,7 +8,7 @@ Setting a non-default `ExecutionOrder` can be done with the `DefaultExecutionOrd
 public class MyKSPMonobehaviour : Monobehaviour
 ```
 
-This can be applied to the various stock objects deriving or directly implementing `Monobehaviour`, such as a `KSPAddon`, `ScenarioModule`, `VesselModule` or even `PartModule`.
+This can be applied to the various stock objects deriving from or directly implementing `Monobehaviour`, such as a `KSPAddon`, `ScenarioModule`, `VesselModule` or even `PartModule`.
 
 Alternatively, KSP provide through the `TimingManager` class static methods allowing to register method delegates at specific points in the execution order (see the `TimingStage` enum), for the three main gameloop messages : `Update`, `LateUpdate` and `FixedUpdate`.
 
