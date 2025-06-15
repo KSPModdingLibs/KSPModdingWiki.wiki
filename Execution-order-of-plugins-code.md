@@ -12,6 +12,8 @@ This can be applied to any class deriving from `Monobehaviour`, including the va
 
 Alternatively, KSP provide through the `TimingManager` class static methods allowing to register method delegates at specific points in the execution order (see the `TimingStage` enum), for the three main gameloop messages : `Update`, `LateUpdate` and `FixedUpdate`.
 
+Using a custom execution order is an advanced use case, and is usually not needed nor recommended unless there is a specific need due to a required interaction with another plugin or stock `Monobehaviour`.
+
 Here is the `ExecutionOrder` for every non-default execution order stock `Monobehaviour`, as of KSP 1.12.5 :
 
 | Execution order | Monobehaviour            | TimingStage         |
