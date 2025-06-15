@@ -1,10 +1,10 @@
-Execution order of the `Monobehaviour` [message methods](https://docs.unity3d.com/2019.4/Documentation/ScriptReference/MonoBehaviour.html) like `Awake()`, `Start()` or `Update()` is determined by the `ExecutionOrder` of the `Monobehaviour. If undefined, the execution order is `0`.
+Execution order of the `Monobehaviour` [message methods](https://docs.unity3d.com/2019.4/Documentation/ScriptReference/MonoBehaviour.html) like `Awake()`, `Start()` or `Update()` is determined by the [`ExecutionOrder`](https://docs.unity3d.com/2022.3/Documentation/ScriptReference/DefaultExecutionOrder.html) of the `Monobehaviour`. If undefined, the execution order is `0`.
 
-Note that while execution order of same `ExecutionOrder` `Monobehaviour` objects is documented as non-deterministic, in practice the messages are usually called by a pre-order depth-first traversal of the scene hierarchy, but this shouldn't be relied upon.
+Note that while execution order of same `ExecutionOrder` `Monobehaviour` objects is documented as non-deterministic, in practice the messages are usually called by a pre-order depth-first traversal of the scene hierarchy, but this isn't true for all messages and in all situations.
 
 Setting a non-default `ExecutionOrder` can be done with an attribute, for example : 
 ```cs
-[ExecutionOrder(12)]
+[DefaultExecutionOrder(50)]
 public class MyKSPMonobehaviour : Monobehaviour
 ```
 
