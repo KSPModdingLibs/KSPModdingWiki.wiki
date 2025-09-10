@@ -88,7 +88,7 @@ up that file and add this:
     </PropertyGroup>
     <!-- include KSPBuildTools - see below -->
     <ItemGroup>
-        <PackageReference Include="KSPBuildTools" Version="0.0.3-alpha.4"></PackageReference>
+        <PackageReference Include="KSPBuildTools" Version="0.0.4"></PackageReference>
     </ItemGroup>
 </Project>
 ```
