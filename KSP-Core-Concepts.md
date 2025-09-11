@@ -28,6 +28,79 @@ Vessels are primarily a collection of Parts, which in turn have a collection of 
 
 Parts are created by cloning a prefab from the `GameDatabase`.  The prefab is accessible via `Part.partInfo.partPrefab`.  The prefab is created during loading via a top-level `PART` node in a cfg file.  In addition to the usual `[KSPField]`s, Parts use LoadObjectFromConfig which means that all fields marked `[Persistent]` will also be loaded from the cfg file.  Even further, top-level keys in the `PART` `ConfigNode` will populate a field with the same name and type in the Part class using reflection.
 
+# AttachNode
+
+This defines how parts connect to each other.  A `PART` config can specify its attachnodes in two ways:
+
+* with a key starting with `node_` 
+* with a `NODE` node:
+
+There are 3 types of attach nodes (`AttachNode.NodeType` enum): 
+
+* `AttachNode.NodeType.Stack` : Connects to other stack nodes.  Illustrated by a green ball in the VAB.
+* `AttachNode.NodeType.Surface` : The anchor point where the part will connect to other parts when it is surface-attached.  A part may only have one surface-attach node.
+* `AttachNode.NodeType.Dock` : An attachnode used for docking ports.
+
+Nodes named `srfAttach` or `attach` are treated specially and assumed to be the surface attach node for the part.
+
+```
+PART
+{
+    node_attach = 0.0,-0.213,0,0.0,-1.0,0.0,0
+    node_stack_bottom = 0, -0.213, 0, 0, -1, 0, 0
+
+    NODE
+    {
+        name = drogue
+        transform = node_drogue
+        size = 0
+        method = FIXED_JOINT
+        crossfeed = True
+        rigid = False
+    }
+}
+```
+
+## `node_` method
+
+The key should have one of these forms:
+
+* `node_attach` : specifies the surface-attach node for the part.  There should only be one.  This is where the part will be "anchored" when it is surface-attached to something else.  The `node_` prefix is stripped and the name of the node becomes `attach`.
+* `node_stack_NAME` : This is the common way to create attachnodes.  The `node_stack_` prefix gets stripped and the name of the attachnode in game becomes `NAME`
+* `node_dock_NAME` : Creates a docking node.  The `node_dock_` prefix is stripped, as above.
+
+The value must have between 6 and 11 entries, separated by commas:
+
+* The first 3 entries are the position of the node, as x, y, z
+* The next 3 entries are the orientation of the node: a normalized vector pointing out of the surface of the part as x, y, z
+* The 7th entry (optional) is the size of the node.  This must be an integer and determines the size of the icon as well as the joint strength.  Defaults to 1 if omitted.  Size 1 typically corresponds to 1.25m parts; 2 is 2.5m, 3 is 3.75m, and so on.
+* The 8th entry (optional) corresponds to `attachMethod`.  This is an integer corresponding to the `AttachNodeMethod` enum (see below).  Defaults to `FIXED_JOINT`
+* The 9th entry (optional) corresponds to `ResourceXFeed`.  This is an integer (but should be 0 or 1).  Defaults to 1.
+* The 10th entry (optional) corresponds to `rigid`.  Integer, defaults to 0.
+* The 11th entry (optional) corresponds to `AllowOneWayXFeed`.  Integer, defaults to 1.
+
+## `NODE` method
+
+This method allows you to configure an attachnode based on a gameobject in the model file.  Must contain `name` and `transform` keys, all others are optional.
+
+* `size` : defaults to 1
+* `crossfeed` : defaults to true
+* `rigid` : defaults to false
+* `method` : defaults to `FIXED_JOINT` unless the node name is `srfAttach` or `attach` - then it will be set to `HINGE_JOINT` and the `method` field is ignored.
+
+```cs
+
+public enum AttachNodeMethod
+{
+	FIXED_JOINT,
+	HINGE_JOINT,
+	LOCKED_JOINT,
+	MERGED_PHYSICS,
+	NO_PHYSICS,
+	NONE
+}
+```
+
 # PartModule
 
 Most of the behavior of Parts is provided by PartModules.  These are instantiated as components on the Part gameobject.  The `PART` node in the cfg file specifies which modules are in the part.
