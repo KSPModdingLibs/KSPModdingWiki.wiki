@@ -38,6 +38,8 @@ Microsoft docs:
 
 [KSP1 Modding Bible](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki) - an extensive wiki (but not editable) largely focused on part modding, but covers some other topics as well.
 
+[Kurgut's IVA Modding Guide](https://github.com/kurgut/KSP-IVA-modding-Guide/wiki)
+
 KSP Forum: Part Modding Guides (possibly outdated, untested):
 - https://forum.kerbalspaceprogram.com/topic/226382-unity-setup-guide-for-iva-editing-2024/
 - https://forum.kerbalspaceprogram.com/topic/160487-official-parttools/
