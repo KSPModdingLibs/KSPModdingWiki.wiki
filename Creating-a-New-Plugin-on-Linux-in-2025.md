@@ -85,10 +85,11 @@ up that file and add this:
     <PropertyGroup>
         <!-- THIS is where the .NET version you'll actually use gets specified. -->
         <TargetFramework>net4.8</TargetFramework>
+        <LangVersion>9</LangVersion>
     </PropertyGroup>
     <!-- include KSPBuildTools - see below -->
     <ItemGroup>
-        <PackageReference Include="KSPBuildTools" Version="0.0.4"></PackageReference>
+        <PackageReference Include="KSPBuildTools" Version="0.0.5"></PackageReference>
     </ItemGroup>
 </Project>
 ```
@@ -149,13 +150,12 @@ folder (***NOT*** the one in your repo) and then run `ln -s /full/path/to/your/r
 
 > [!TIP]
 > If you are having trouble with KSPBuildTools being able to put your built files in the right directory, you may need to
-> set $(RepoRootPath) and/or $(BinariesOutputRelativePath) in your .csproj file like this (add right after the first 
+> set `$(RepoRootPath)` and/or `$(BinariesOutputRelativePath)` in your .csproj file like this (put it right after the first 
 > `<PropertyGroup/>` tag):
 > ```xml
 >      <PropertyGroup>
->         <ModName>YourModNameHere</ModName>
 >         <RepoRootPath>$(MSBuildThisFileDirectory)/../</RepoRootPath>
->         <BinariesOutputRelativePath>GameData/$(ModName)/</BinariesOutputRelativePath>
+>         <BinariesOutputRelativePath>GameData/$(SolutionName)/</BinariesOutputRelativePath>
 >     </PropertyGroup>
 > ```
 
