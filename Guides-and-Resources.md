@@ -8,7 +8,7 @@
 
 Creating a new plugin mod: [Windows](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod-on-Windows) - [Linux](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-New-Plugin-on-Linux-in-2025)
 
-[Debugging KSP Plugins](https://gist.github.com/gotmachine/d973adcb9ae413386291170fa346d043)
+[Debugging and profiling KSP Plugins](https://gist.github.com/gotmachine/d973adcb9ae413386291170fa346d043)
 
 [KSP API Reference](https://programmerfailure.github.io/KSPDocsSite/) - Currently just a copy of the last available one
 
