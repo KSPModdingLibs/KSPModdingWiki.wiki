@@ -1,5 +1,3 @@
-Written by @xavier2910
-
 >[!NOTE]
 >This is not at all comprehensive; I'm still new to KSP modding.
 
