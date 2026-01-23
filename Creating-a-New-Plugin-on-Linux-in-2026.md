@@ -1,4 +1,4 @@
-# Howto: develop KSP plugins on linux
+Written by @xavier2910
 
 >[!NOTE]
 >This is not at all comprehensive; I'm still new to KSP modding.
@@ -10,7 +10,7 @@ Despite the facts that:
 You can still develop KSP plugins on linux! Here's how:
 
 ## 1: Install the necessary tools
-* I imagine you already have your favorite text editor; I use [VSCode](https://code.visualstudio.com/) with these extensions:
+* I imagine you already have your favorite text editor; [VSCode](https://code.visualstudio.com/) with these extensions works well:
   * C#
   * C# Snippets
   * C# XML Documentation Comments
@@ -19,10 +19,7 @@ You can still develop KSP plugins on linux! Here's how:
   * Unity Code Snippets
   * XML \(for editing .csproj files\)
 * Git/Hub
-* The latest version of [Mono](https://www.mono-project.com/). At the time of writing this is 6.12; run `mono --version`
-  to see your Mono version. Note that this may not be the version available through your package manager.
-* The [dotnet CLI](https://dotnet.microsoft.com/en-us/download). This may be available from your package manager; I got it from
-  snap (`snap install --classic dotnet-sdk`). Either version 8 or 9 works.
+* The [dotnet CLI](https://dotnet.microsoft.com/en-us/download). This may be available thorugh your package manager; if not, you can get it through snap. Any modern version works (eg 8, 9, 10).
 
 > [!IMPORTANT]
 > The version of the dotnet CLI you install is not and should not be 4, the version of .NET KSP uses. This will be specified in the
@@ -89,7 +86,7 @@ up that file and add this:
     </PropertyGroup>
     <!-- include KSPBuildTools - see below -->
     <ItemGroup>
-        <PackageReference Include="KSPBuildTools" Version="0.0.5"></PackageReference>
+        <PackageReference Include="KSPBuildTools" Version="1.1.1"></PackageReference>
     </ItemGroup>
 </Project>
 ```
@@ -106,15 +103,13 @@ devs' machines, and so it is a good idea to create a .csproj.user file in the sa
     <PropertyGroup>
         <!-- this should be the DIRECTORY in which
              KSP.x86_64 resides -->
-        <KSPRoot>/fully/qualified/path/to/KSP/</KSPRoot>
+        <KSPBT_GameRoot>/fully/qualified/path/to/KSP/</KSPBT_GameRoot>
     </PropertyGroup>
 </Project>
 ```
 
 >[!TIP]
->If you have installed KSP via steam this path may be in the hidden folder `~/.steam`. KSPBuildTools can detect KSP from steam
->on other platforms, but not on Linux. If you're reading this and you have installed KSP via steam, please consider opening a PR
->on KSPBuildTools to get this added.
+>If you have installed KSP via steam KSPBT should detect it automatically See their [documentation](https://kspbuildtools.readthedocs.io/en/1.1.1/msbuild/ksp-install.html) for more info on that.
 
 Now, it is finally time to...
 
@@ -131,11 +126,10 @@ If you get any errors about msbuild not being found, make sure the latest mono i
 >`/usr/lib/mono/msbuild/Current/bin/Microsoft.Common.CurrentVersion.targets(31,3): warning MSB4011: "/home/you/path/to/repo/src/YourModName.csproj.user" cannot be imported again. It was already imported at "/home/you/.nuget/packages/kspbuildtools/0.0.3/build/KSPBuildTools.props (49,3)". This is most likely a build authoring error. This subsequent import will be ignored. [/home/you/your/repo/src/YourModName.csproj]`
 >This is harmless and can be ignored.
 
-## 5: Not quite: testing out your plugin
+## 5: Testing out your plugin
 
 So, you've built your plugin. Now comes the moment of truth: does it work? Well, first, it has to get inside your GameData
-folder so KSP can load it. While you could copy the build output over, this will quickly become tedious and you'll forget
-yada yada yada. So, it's far better to symlink it in, so that every time you build, KSP will automatically load your new
+folder so KSP can load it. While you could copy the build output over, this will quickly become tedious and you'll forget at some point or other, so it's a better idea to symlink it in, so that every time you build, KSP will automatically load your new
 version.
 
 So, the build process should have created a folder called `GameData` in your repo and under it something like this:
@@ -146,20 +140,19 @@ GameData
     └── YourModName.pdb
 ```
 The YourModName directory is what you'll want to symlink to. So go ahead and open a terminal in your ***KSP*** GameData
-folder (***NOT*** the one in your repo) and then run `ln -s /full/path/to/your/repo/GameData/YourModName`.
+folder (the one in the directory you set KSPBT_GameRoot to) and then run `ln -s /full/path/to/your/repo/GameData/YourModName`.
 
 > [!TIP]
 > If you are having trouble with KSPBuildTools being able to put your built files in the right directory, you may need to
-> set `$(RepoRootPath)` and/or `$(BinariesOutputRelativePath)` in your .csproj file like this (put it right after the first 
+> set `$(KSPBT_ModRoot)` in your .csproj file like this (put it right after the first 
 > `<PropertyGroup/>` tag):
 > ```xml
->      <PropertyGroup>
->         <RepoRootPath>$(MSBuildThisFileDirectory)/../</RepoRootPath>
->         <BinariesOutputRelativePath>GameData/$(SolutionName)/</BinariesOutputRelativePath>
+>     <PropertyGroup>
+>         <KSPBT_ModRoot>$(MSBuildThisFileDirectory)/../GameData/$(SolutionName)</KSPBT_ModRoot>
 >     </PropertyGroup>
 > ```
 
-Now, start KSP! (for load time's sake, I hope you chose an unmodded install....) Open a sandbox save, launch a stock ship
+Now, start KSP! (for load time's sake, I hope you chose an unmodded install....) Open a sandbox save, launch a ship
 and celebrate by destroying random parts on the vehicle! (That's what the example code does. Hit LeftAlt+1.)
 
 ## 6: Some housekeeping and other cool stuff
@@ -171,18 +164,18 @@ this to my .csproj file, just before the KSPBuildTools import:
 ```xml
     <!-- Add cleanup -->
     <Target Name="CleanRepo" AfterTargets="CoreClean">
-        <Delete Files="$(RepoRootPath)GameData/$(SolutionName)/$(SolutionName).dll" />
-        <Delete Files="$(RepoRootPath)GameData/$(SolutionName)/$(SolutionName).pdb" />
-        <Delete Files="$(RepoRootPath)GameData/$(SolutionName)/$(SolutionName).version" />
+        <Delete Files="$(KSPBT_ModRoot)/$(SolutionName).dll" />
+        <Delete Files="$(KSPBT_ModRoot)/$(SolutionName).pdb" />
+        <Delete Files="$(KSPBT_ModRoot)/$(SolutionName).version" />
     </Target>
 ```
 This simply says to .NET, whenever you clean the repo, delete these files in the repo GameData folder. To clean,
 run `dotnet clean`. Also, these files in your repo GameData are not covered by the Dotnet .gitignore, so I'd recommend
 adding `*.dll`, `*.pdb` and `*.version` to your .gitgnore.
 
-So now you should be able to use all the cool features of KSPBuildTools, like .version file generation, mod dependency
-auto-installation for your project via CKAN, logging tools/helpers, and other such goodies. Highly recommend the
-[full documentation](https://kspbuildtools.readthedocs.io/en/stable/index.html).
+Now you should be able to use all the cool features of KSPBuildTools, like .version file generation or mod dependency
+auto-installation for your project via CKAN. Highly recommend the
+[full documentation](https://kspbuildtools.readthedocs.io/en/stable/index.html). There is also [KSPCommunityLib](https://git.offworldcolonies.nexus/KSPModdingLibs/KSPCommunityLib), which now has the logging utilites KSPBT used to have.
 
 Also, it is probably a good idea to add a `src/Properties/AssemblyInfo.cs` to your project. Though I think it may not be necessary
 given certain KSPBuildTools features. See their docs. This is one of those things I'm still figuring out. I just copy-pasted mine
@@ -191,4 +184,4 @@ from KSPCF's and appeased the compiler when it complained (and changed the names
 ## Some Credits
 I had a lot of help getting all this set up, especially from JonnyOThan on discord. This page is structually and conceptually based on
 [one by HBStratos](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod), which is phenomenal but uses VS
-and is on a Windows platform.
+on Windows.
