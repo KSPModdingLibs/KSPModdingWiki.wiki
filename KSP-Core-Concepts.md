@@ -105,11 +105,13 @@ public enum AttachNodeMethod
 
 Most of the behavior of Parts is provided by PartModules.  These are instantiated as components on the Part gameobject.  The `PART` node in the cfg file specifies which modules are in the part.
 
-Most of the player-facing functionality in a PartModule is usually handled by `[KSPField]`s and `[KSPEvent]`s.  Any property with `[KSPField(isPersistant=true)]` will be automatically saved in craft files and vessels in flight.
+Most of the player-facing functionality in a PartModule is usually handled by `[KSPField]`s and `[KSPEvent]`s.  Any property or field with `[KSPField(isPersistant=true)]` will be automatically saved in craft files and vessels in flight.
 
 # VesselModule
 
 Classes that inherit from `VesselModule` will be added to every `Vessel` in the world.  This is a good place to store information per-vessel and especially for unloaded vessels, as well as persisting per-vessel data to the save file.  Please pay careful attention to the `Activation` and `ShouldBeActive` methods so that you do not spend time updating unloaded vessels, flags, debris, etc. if you don't need to.
+
+Like PartModules, any property or field with `[KSPField(isPersistant = true)]` will be automatically saved.
 
 # ScenarioModule
 
