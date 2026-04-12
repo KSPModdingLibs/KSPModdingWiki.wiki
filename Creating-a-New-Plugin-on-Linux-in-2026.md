@@ -3,7 +3,7 @@
 
 Despite the facts that:
 * Visual Studio (at least to my knowledge) is uninstallable on linux (even thru wine)
-* the .NET Framework 4, which KSP uses, is fully incopatible with non-windows systems, and was designed to be so
+* the .NET Framework 4, which KSP uses, is fully incompatible with non-windows systems, and was designed to be so
 
 You can still develop KSP plugins on linux! Here's how:
 
@@ -107,7 +107,7 @@ devs' machines, and so it is a good idea to create a .csproj.user file in the sa
 ```
 
 >[!TIP]
->If you have installed KSP via steam KSPBT should detect it automatically See their [documentation](https://kspbuildtools.readthedocs.io/en/1.1.1/msbuild/ksp-install.html) for more info on that.
+>If you have installed KSP via steam KSPBT should detect it automatically. See their [documentation](https://kspbuildtools.readthedocs.io/en/1.1.1/msbuild/ksp-install.html) for more info on that.
 
 Now, it is finally time to...
 
@@ -116,8 +116,6 @@ Now, it is finally time to...
 For .NET to know where your project file (.csproj) is, you have to add it to the solution via `dotnet sln add src/YourModName.csproj`.
 Then you can run `dotnet build` in your repo root. This should install KSPBuildTools and any other dependencies your project may have 
 automatically, but if it does not, you can run `dotnet restore` to install them.
-
-If you get any errors about msbuild not being found, make sure the latest mono is properly installed and on your PATH.
 
 >[!NOTE]
 >While doing this you may get a warning like this:
@@ -175,11 +173,7 @@ Now you should be able to use all the cool features of KSPBuildTools, like .vers
 auto-installation for your project via CKAN. Highly recommend the
 [full documentation](https://kspbuildtools.readthedocs.io/en/stable/index.html). There is also [KSPCommunityLib](https://git.offworldcolonies.nexus/KSPModdingLibs/KSPCommunityLib), which now has the logging utilites KSPBT used to have.
 
-Also, it is probably a good idea to add a `src/Properties/AssemblyInfo.cs` to your project. Though I think it may not be necessary
-given certain KSPBuildTools features. See their docs. This is one of those things I'm still figuring out. I just copy-pasted mine
-from KSPCF's and appeased the compiler when it complained (and changed the names and stuff).
-
 ## Some Credits
-I had a lot of help getting all this set up, especially from JonnyOThan on discord. This page is structually and conceptually based on
+I had a lot of help getting all this set up, especially from JonnyOThan on discord. This page is structurally and conceptually based on
 [one by HBStratos](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod), which is phenomenal but uses VS
 on Windows.
