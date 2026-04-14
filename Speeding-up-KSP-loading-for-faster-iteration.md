@@ -1,6 +1,6 @@
 Since most changes to code or content requires restarting the game, it helps a lot to make loading times as fast as possible.
 
-You can strip out a lot of unnecessary features to make KSP load faster for mod development. Some folders you can usually delete (unless your mod will need them):
+You can strip out a lot of unnecessary features to make KSP load faster for mod development. These are some folders in GameData/Squad you can usually delete (unless your mod will need them):
 * ``KSPedia``
 * ``Missions``
 * ``Spaces`` (IVAs)
@@ -10,7 +10,7 @@ You can strip out a lot of unnecessary features to make KSP load faster for mod 
 * ``Agencies`` May cause minor issues
 * ``Flags``, ``FlagsAgency`` and ``FlagsOrganization`` May also cause minor issues
 
-You should also delete any stock parts that you don't need for testing your mod, as well as the DLC folders.
+If you don't need any of the DLC content, feel free to delete GameData/SquadExpansion as well.
 
 You can also install the QuickStart mod to have the game automatically return to the scene you left it in: https://spacedock.info/mod/110/QuickStart
 
