@@ -16,7 +16,7 @@ Creating a new plugin mod: [Windows](https://github.com/KSPModdingLibs/KSPModdin
 
 [KSP Unity Script Execution Order](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Execution-order-of-plugins-code)
 
-[Decompiling KSP](https://gist.github.com/SabrCat/af9250029a93eec67b37ec9bd8a1009d)
+[Decompiling KSP](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Decompiling-KSP)
 
 [YT: Patched Conics Modding Journey](https://www.youtube.com/watch?v=maQjOMWcZho)
 
