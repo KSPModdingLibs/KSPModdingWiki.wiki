@@ -12,3 +12,5 @@
   An excellent tool for reading, searching, and filtering large log files
 * [UnityExplorerKSP](https://github.com/KSPModdingLibs/UnityExplorerKSP?tab=readme-ov-file)  
   A KSP-specific version of UnityExplorer, which runs in-game and lets you inspect and edit nearly anything within the unity engine.
+* [dotTrace](https://www.jetbrains.com/profiler/download/other/#releases-2025)  
+  A very powerful sampling profiler.  Use version 2025.2 or earlier
