@@ -1,3 +1,4 @@
+# Pruning
 Since most changes to code or content requires restarting the game, it helps a lot to make loading times as fast as possible.
 
 You can strip out a lot of unnecessary features to make KSP load faster for mod development. These are some folders in `GameData/Squad` you can usually delete (unless your mod will need them):
@@ -14,6 +15,9 @@ Additional folders:
 * `GameData/SquadExpansion` (DLCs)
 * `Ships` (stock template crafts)
 
-You can also install the QuickStart mod to have the game automatically return to the scene you left it in: https://spacedock.info/mod/110/QuickStart
+# Installing
 
-Additionally, installing [KSPCommunityFixes](https://forum.kerbalspaceprogram.com/topic/204002-18-112-kspcommunityfixes-bugfixes-and-qol-tweaks/) will speed up game loading through various optimizations.
+You can install the following mods for their utilities:
+- [QuickStart](https://spacedock.info/mod/110/QuickStart) to have the game automatically return to the scene you left it in. 
+- [KSP Community Fixes](https://forum.kerbalspaceprogram.com/topic/204002-*/) will speed up game loading through various optimizations.
+- [HotReload](https://forum.kerbalspaceprogram.com/topic/230309-*/) which allows for hot-swapping modules and scenarios without leaving the current scene.
