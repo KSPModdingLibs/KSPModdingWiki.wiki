@@ -40,6 +40,8 @@ Microsoft docs:
 
 [Kurgut's IVA Modding Guide](https://github.com/kurgut/KSP-IVA-modding-Guide/wiki)
 
+[Kavaeric's Guide to Creating Engines](https://kavaeric.notion.site/Creating-engines-for-KSP-16f8338f483b473486ca9657674d85e2)
+
 KSP Forum: Part Modding Guides (possibly outdated, untested):
 - https://forum.kerbalspaceprogram.com/topic/226382-unity-setup-guide-for-iva-editing-2024/
 - https://forum.kerbalspaceprogram.com/topic/160487-official-parttools/
