@@ -16,6 +16,9 @@ You can still develop KSP plugins on linux! Here's how:
   * KSP CFG Language Server
   * Unity Code Snippets
   * XML \(for editing .csproj files\)
+* Alternatively, [Jetbrains Rider](https://www.jetbrains.com/rider/) works as a full IDE for
+  developing KSP mods, and, with the Unity extension, supports step-through debugging for
+  your mods.
 * Git/Hub
 * The [dotnet CLI](https://dotnet.microsoft.com/en-us/download). This may be available thorugh your package manager; if not, you can get it through snap. Any modern version works (eg 8, 9, 10).
 
