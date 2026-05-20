@@ -34,6 +34,10 @@ Microsoft docs:
 
 [Handbook](https://github.com/sarbian/ModuleManager/wiki/Module-Manager-Handbook) - official docs
 
+# Planet Modding
+
+[Kopernicus Wiki](https://kopernicuswiki.org/)
+
 # Parts / Models
 
 [KSP1 Modding Bible](https://github.com/the-dev-hole/the_ksp_1_modding_bible/wiki) - an extensive wiki (but not editable) largely focused on part modding, but covers some other topics as well.
