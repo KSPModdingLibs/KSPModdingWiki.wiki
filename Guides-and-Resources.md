@@ -4,6 +4,10 @@
 
 [Modding Tools](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Tools)
 
+[CKAN Spec](https://github.com/KSP-CKAN/CKAN/blob/master/Spec.md)
+
+[Addon Version Checker Spec](https://github.com/linuxgurugamer/KSPAddonVersionChecker/blob/master/Documents/MiniAVC/README.md)
+
 # Plugins
 ###### Info: KSP [uses](https://wiki.kerbalspaceprogram.com/wiki/Version_history#v1.12) Unity 2019.4.18f1 LTS
 
