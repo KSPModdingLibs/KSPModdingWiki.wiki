@@ -5,6 +5,7 @@
 [Modding Tools](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Tools)
 
 # Plugins
+###### Info: KSP [uses](https://wiki.kerbalspaceprogram.com/wiki/Version_history#v1.12) Unity 2019.4.18f1 LTS
 
 Creating a new plugin mod: [Windows](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod-on-Windows) - [Linux](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-New-Plugin-on-Linux-in-2026)
 
@@ -27,6 +28,8 @@ Microsoft docs:
 * [.NET 4.8 API reference](https://learn.microsoft.com/en-us/dotnet/api/?view=netframework-4.8.1)
 
 [Unity 2019.4 Scripting Reference](https://docs.unity3d.com/2019.4/Documentation/ScriptReference/index.html)
+
+[Unity 2019.4 Event Execution Order](https://docs.unity3d.com/2019.4/Documentation/Manual/ExecutionOrder.html)
 
 # ModuleManager
 
