@@ -57,3 +57,5 @@ KSP Forum: Part Modding Guides (possibly outdated, untested):
 - https://wiki.kerbalspaceprogram.com/wiki/Category:Modding_Tutorials
 - https://wiki.kerbalspaceprogram.com/wiki/Tutorial:Making_an_asset_from_start_to_finish
 - https://forum.kerbalspaceprogram.com/search/?q=Tutorial&quick=1&type=forums_topic&nodes=36&updated_after=any&sortby=relevancy&search_in=titles
+
+[Kerbal Models Collection](https://drive.google.com/file/d/1vBLpReNC0hv_zhUcx0yG2z6eRRExMDYf/view) - A collection of models for Kerbals
