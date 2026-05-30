@@ -12,9 +12,9 @@ A list of places focused on mod development.
 ### Ways to support mod-makers
 ###### This section is specifically for those who help the KSP modding ecosystem without hiding their completed creations behind paywalls.
 
-* [LinuxGuruGamer](https://www.patreon.com/c/linuxgurugamer/home) - The creator or maintainer of many old KSP mods
+* [LinuxGuruGamer](https://www.patreon.com/c/linuxgurugamer/home) - The creator or adopter of many old KSP mods
 * [VITAS/SpaceDock](https://www.patreon.com/c/spacedock/home) - The creator and host of [SpaceDock](https://spacedock.info/)
 * [PJF/CKAN](https://www.patreon.com/c/_pjf/home) - The creator of [CKAN](https://github.com/KSP-CKAN/CKAN) and many KSP mods, also the host of various online CKAN infrastructure
 * [HebaruSan](https://www.paypal.com/paypalme/HebaruSan) - The main person who maintains modern CKAN and its modlist, and the creator of a couple KSP mods
 * [Linx](https://www.patreon.com/c/linx_/home) - Creator of Parallax, a mod that enhances planet shaders
-* [MirageDev](https://www.patreon.com/cw/MirageDev) - Creator of Firefly, a mod that enhance re-entry effects
+* [MirageDev](https://www.patreon.com/cw/MirageDev) - Creator of Firefly, a mod that enhances re-entry effects
