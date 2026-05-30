@@ -36,6 +36,8 @@ Microsoft docs:
 
 [Unity 2019.4 Event Execution Order](https://docs.unity3d.com/2019.4/Documentation/Manual/ExecutionOrder.html)
 
+[TextMeshPro KSP Mirror](https://git.offworldcolonies.nexus/KSPModdingLibs/TextMeshPro)
+
 # ModuleManager
 
 [Field Guide](https://al2me6.notion.site/A-Field-Guide-To-ModuleManager-279b026272314cbfb24ea3a6cc406371) - unofficial, incomplete, but covers a lot of caveats that the official docs don't
