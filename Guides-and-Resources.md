@@ -26,6 +26,7 @@ Creating a new plugin mod: [Windows](https://github.com/KSPModdingLibs/KSPModdin
 Microsoft docs:
 * [MSBuild/.csproj reference](https://learn.microsoft.com/en-us/visualstudio/msbuild/msbuild?view=vs-2022)
 * [.NET 4.8 API reference](https://learn.microsoft.com/en-us/dotnet/api/?view=netframework-4.8.1)
+* [.NET Numeric Format Strings](https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings)
 
 [Unity 2019.4 Scripting Reference](https://docs.unity3d.com/2019.4/Documentation/ScriptReference/index.html)
 
