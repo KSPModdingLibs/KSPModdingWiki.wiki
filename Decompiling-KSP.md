@@ -19,7 +19,7 @@ Considering that KSP is a completely dead game, and that KSP2 has been abandoned
 ![image](https://imgs.xkcd.com/comics/faust_20.png)
  </details>
 
-This guide assumes you have read and followed the [KSP modding starter guide](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod-on-Windows).
+This guide assumes you have read and followed my [KSP modding starter guide](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod-on-Windows).
 
 # 1. Deobfuscate Assembly-CSharp.dll with de4dot
 Kerbal Space Program has not only been compiled with Unity, it has also been obfuscated to make decompilaton harder. Thankfully, there are tools around that.
@@ -75,7 +75,7 @@ We have deobfuscated KSP now, but it is still in compiled in .dll form. ILSpy is
 You now have a fully decompiled version of KSP, ready to be imported into Visual Studio.
 
 # 3. Importing into Visual Stuido
-You should already have Visual Studio Community 2022 installed from my previous guide on how to write a basic mod for KSP. 
+You should already have [Visual Studio Community 2022](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history#evergreen-bootstrappers) installed from my previous guide on how to write a basic mod for KSP. 
 ## 3.1 Loading the Project
 - Open Visual Studio and select ``Open a project or solution``. Find where you saved the code in the previous step and load the ``Assembly-CSharp-cleaned.csproj`` file.
 - Select ``File`` -> ``Save All`` and in the popup save your ``Assembly-CSharp-cleaned.sln`` file into the folder **above** ``Assembly-CSharp/``. If you followed my naming, this will be ``User Home/source/Repos/KSP-Decompiled/``. For KSP build tools it will be much more convenient if the solution is not saved in the ``Assembly-CSharp`` Folder.
