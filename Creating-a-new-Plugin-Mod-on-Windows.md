@@ -1,9 +1,9 @@
 Written by [@HB-Stratos](https://github.com/HB-Stratos)
-# How to Mod KSP in 2024
+# How to Mod KSP in 2026
 
 I am not a mod developer, I am just starting out. I got a lot of help, and I'm writing this as a mental note for myself, as well as a hopefully correct guide for others who may want to start with KSP mod developement.
 ## 1. Installing Visual Studio Community 2022
-* Download Visual Studio Community (not VS Code) from here: https://visualstudio.microsoft.com/vs/community/
+* Download the latest Visual Studio Community 2022 (not VS Code) from [here](https://learn.microsoft.com/en-us/visualstudio/releases/2022/release-history#evergreen-bootstrappers):
 * Run the installer
 * During installation, make sure you install ``.Net desktop developement`` as seen here: 
 
