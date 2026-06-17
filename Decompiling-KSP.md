@@ -19,7 +19,7 @@ Considering that KSP is a completely dead game, and that KSP2 has been abandoned
 ![image](https://imgs.xkcd.com/comics/faust_20.png)
  </details>
 
-This guide assumes you have read and followed my [KSP modding starter guide](https://gist.github.com/HB-Stratos/f95fd86264013f82c66e6cd344452dbf).
+This guide assumes you have read and followed the [KSP modding starter guide](https://github.com/KSPModdingLibs/KSPModdingWiki/wiki/Creating-a-new-Plugin-Mod-on-Windows).
 
 # 1. Deobfuscate Assembly-CSharp.dll with de4dot
 Kerbal Space Program has not only been compiled with Unity, it has also been obfuscated to make decompilaton harder. Thankfully, there are tools around that.
