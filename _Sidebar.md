@@ -14,6 +14,7 @@
 * **[Execution order of plugins code](Execution-order-of-plugins-code)**
 * **[KSP Core Concepts](KSP-Core-Concepts)**
 * **[Speeding up KSP loading for faster iteration](Speeding-up-KSP-loading-for-faster-iteration)**
+* **[Decompiling KSP](Decompiling-KSP)**
 
 ### Wiki Resources
 * **[Template Page](Template-Page)**
